@@ -171,3 +171,5 @@ cython_debug/
 .pypirc
 *.bat
 *.txt
+history-*.json
+.DS_Store
